@@ -1,16 +1,34 @@
-## Hi there 👋
+# Opa! Eu sou o Byn
 
-<!--
-**byndevelop/Byndevelop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+* 🤖 Desenvolvo bots personalizados para servidores do Discord
+* 💻 Trabalho com criação de sites e lojas virtuais
+* 🎨 Crio logos, banners e identidades visuais personalizadas
+* 👕 Desenvolvo roupas e realizo modificações de texturas para FiveM
+* 🚀 Sempre buscando aprender mais sobre tecnologia, design e desenvolvimento
 
-Here are some ideas to get you started:
+📫 Contate-me pelo e-mail: [bynscammer@gmail.com](mailto:bynscammer@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+### Tecnologias e ferramentas
+
+<div>
+  <img align="center" alt="JavaScript" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
+  <img align="center" alt="HTML" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
+  <img align="center" alt="CSS" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
+  <img align="center" alt="Node.js" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
+  <img align="center" alt="Python" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
+</div>
+
+<br>
+
+### Contato
+
+<div>
+  <a href="mailto:bynscammer@gmail.cogm">
+    <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+  </a>
+  <a href="https://discord.gg/CapRhwSxGn">
+    <img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white">
+  </a>
+</div>
