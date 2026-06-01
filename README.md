@@ -6,7 +6,7 @@
 * 👕 Desenvolvo roupas e realizo modificações de texturas para FiveM
 * 🚀 Sempre buscando aprender mais sobre tecnologia, design e desenvolvimento
 
-📫 Contate-me pelo e-mail: [bynscammer@gmail.com](mailto:brayandangui@gmail.com)
+📫 Contate-me pelo e-mail: [brayandangui@gmail.com](mailto:brayandangui@gmail.com)
 
 <br>
 
