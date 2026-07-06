@@ -1,12 +1,15 @@
-# Opa! Eu sou o Byn
+# Olá! Eu sou o Byn
+
+Sou desenvolvedor e designer, focado em criar soluções personalizadas para servidores, projetos digitais e comunidades online. Trabalho com desenvolvimento para **FiveM**, criação de **bots para Discord**, **sites**, **lojas virtuais**, **designs personalizados** e muito mais.
 
 * 🤖 Desenvolvo bots personalizados para servidores do Discord
-* 💻 Trabalho com criação de sites e lojas virtuais
-* 🎨 Crio logos, banners e identidades visuais personalizadas
-* 👕 Desenvolvo roupas e realizo modificações de texturas para FiveM
-* 🚀 Sempre buscando aprender mais sobre tecnologia, design e desenvolvimento
+* 💻 Crio sites, landing pages e lojas virtuais modernas
+* 🧩 Trabalho com bases, scripts e sistemas personalizados para FiveM
+* 👕 Desenvolvo roupas, packs e modificações de texturas para FiveM
+* 🎨 Crio logos, banners, identidades visuais e artes profissionais
+* 🚀 Estou sempre buscando evoluir em tecnologia, design e desenvolvimento
 
-📫 Contate-me pelo e-mail: [brayandangui@gmail.com](mailto:brayandangui@gmail.com)
+📫 Entre em contato pelo e-mail: [brayandangui@gmail.com](mailto:brayandangui@gmail.com)
 
 <br>
 
@@ -25,7 +28,7 @@
 ### Contato
 
 <div>
-  <a href="mailto:bynscammer@gmail.cogm">
+  <a href="mailto:brayandangui@gmail.com">
     <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
   <a href="https://discord.gg/CapRhwSxGn">
