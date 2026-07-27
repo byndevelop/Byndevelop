@@ -89,9 +89,9 @@ detecção de comportamentos suspeitos e gerenciamento de punições.
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=byndevelop&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br)
+![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=byndevelop&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=byndevelop&layout=compact&theme=github_dark&hide_border=true&locale=pt-br)
+![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=byndevelop&layout=compact&theme=github_dark&hide_border=true&locale=pt-br)
 
 </div>
 
