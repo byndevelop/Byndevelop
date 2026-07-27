@@ -1,64 +1,64 @@
 <div align="center">
 
-# Olá, eu sou o Byn 👋
+# Hello, I'm Byn 👋
 
-### Desenvolvedor de sistemas, ferramentas e soluções digitais
+### Developer of systems, tools, and digital solutions
 
-Trabalho com desenvolvimento voltado para **FiveM**, **Discord**,  
-**otimização de sistemas**, **segurança** e projetos personalizados.
+I work with development focused on **FiveM**, **Discord**,  
+**system optimization**, **security**, and custom projects.
 
 [![Discord](https://img.shields.io/badge/Discord-@bpi7-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com)
-[![Gmail](https://img.shields.io/badge/Contato-E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:brayandangui@gmail.com)
+[![Gmail](https://img.shields.io/badge/Contact-E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:brayandangui@gmail.com)
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre mim
+## 👨‍💻 About me
 
-Sou desenvolvedor e designer, focado na criação de sistemas modernos,  
-funcionais e personalizados para projetos digitais e comunidades.
+I am a developer and designer focused on creating modern,  
+functional, and customized systems for digital projects and communities.
 
-Atualmente trabalho principalmente com:
+I currently work mainly with:
 
-- 🎮 Bases, scripts e sistemas personalizados para FiveM
-- 🤖 Bots avançados para servidores do Discord
-- 🛡️ Desenvolvimento e estudo de sistemas anticheat
-- ⚡ Ferramentas de otimização e melhoria de desempenho
-- 🌐 Sites, painéis administrativos e sistemas web
-- 🎨 Interfaces, identidades visuais e experiências digitais
-- 🔐 Sistemas de segurança, proteção e gerenciamento
+- 🎮 Custom FiveM bases, scripts, and systems
+- 🤖 Advanced bots for Discord servers
+- 🛡️ Development and research of anti-cheat systems
+- ⚡ Optimization and performance improvement tools
+- 🌐 Websites, administrative panels, and web systems
+- 🎨 Interfaces, visual identities, and digital experiences
+- 🔐 Security, protection, and management systems
 
-Busco sempre aprimorar meus conhecimentos e desenvolver projetos  
-cada vez mais completos, seguros e profissionais.
+I am always looking to improve my knowledge and develop  
+increasingly complete, secure, and professional projects.
 
 ---
 
-## 🚀 Principais áreas
+## 🚀 Main areas
 
 ### FiveM
 
-Desenvolvimento e personalização de bases, scripts, interfaces,  
-sistemas administrativos, campeonatos e integrações externas.
+Development and customization of bases, scripts, interfaces,  
+administrative systems, tournaments, and external integrations.
 
 ### Discord
 
-Criação de bots para gerenciamento, tickets, segurança, lojas,  
-comunidades, campeonatos, logs e automações.
+Development of bots for management, tickets, security, stores,  
+communities, tournaments, logs, and automation.
 
-### Otimização
+### Optimization
 
-Desenvolvimento de ferramentas focadas em desempenho, organização,  
-limpeza de arquivos e otimização de configurações do sistema.
+Development of tools focused on performance, organization,  
+file cleanup, and system configuration optimization.
 
-### Segurança e anticheat
+### Security and anti-cheat
 
-Estudo e desenvolvimento de sistemas de proteção, análise de eventos,  
-detecção de comportamentos suspeitos e gerenciamento de punições.
+Research and development of protection systems, event analysis,  
+suspicious behavior detection, and punishment management.
 
 ---
 
-## 🛠️ Tecnologias e linguagens
+## 🛠️ Technologies and languages
 
 <div align="center">
 
@@ -67,11 +67,11 @@ detecção de comportamentos suspeitos e gerenciamento de punições.
 ![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=3776AB)
 ![HTML5](https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=E34F26)
 ![CSS3](https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=1572B6)
-![C++](https://img.shields.io/badge/C++-Básico-111111?style=for-the-badge&logo=cplusplus&logoColor=00599C)
+![C++](https://img.shields.io/badge/C++-Basic-111111?style=for-the-badge&logo=cplusplus&logoColor=00599C)
 
 </div>
 
-### Ferramentas
+### Tools
 
 <div align="center">
 
@@ -85,30 +85,30 @@ detecção de comportamentos suspeitos e gerenciamento de punições.
 
 ---
 
-## 📊 Estatísticas
+## 📊 Statistics
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=byndevelop&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br)
+![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=byndevelop&show_icons=true&theme=github_dark&hide_border=true)
 
-![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=byndevelop&layout=compact&theme=github_dark&hide_border=true&locale=pt-br)
+![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=byndevelop&layout=compact&theme=github_dark&hide_border=true)
 
 </div>
 
 ---
 
-## 📌 Projetos e objetivos
+## 📌 Projects and goals
 
-- Desenvolver ferramentas profissionais e bem estruturadas
-- Criar sistemas seguros e fáceis de configurar
-- Evoluir meus conhecimentos em desenvolvimento backend
-- Aprimorar meus conhecimentos em C++
-- Criar soluções personalizadas para diferentes comunidades
-- Melhorar constantemente a qualidade dos meus projetos
+- Develop professional and well-structured tools
+- Create secure and easy-to-configure systems
+- Improve my backend development knowledge
+- Improve my C++ knowledge
+- Create customized solutions for different communities
+- Constantly improve the quality of my projects
 
 ---
 
-## 📫 Contato
+## 📫 Contact
 
 - **Discord:** `@bpi7`
 - **E-mail:** `brayandangui@gmail.com`
@@ -118,8 +118,9 @@ detecção de comportamentos suspeitos e gerenciamento de punições.
 
 <div align="center">
 
-### Transformando ideias em sistemas, ferramentas e experiências digitais.
+### Turning ideas into systems, tools, and digital experiences.
 
-**Desenvolvido por Byn**
+**Developed by Byn**
 
 </div>
+
