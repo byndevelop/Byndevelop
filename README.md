@@ -1,37 +1,125 @@
-# Olá! Eu sou o Byn
+<div align="center">
 
-Sou desenvolvedor e designer, focado em criar soluções personalizadas para servidores, projetos digitais e comunidades online. Trabalho com desenvolvimento para **FiveM**, criação de **bots para Discord**, **sites**, **lojas virtuais**, **designs personalizados** e muito mais.
+# Olá, eu sou o Byn 👋
 
-* 🤖 Desenvolvo bots personalizados para servidores do Discord
-* 💻 Crio sites, landing pages e lojas virtuais modernas
-* 🧩 Trabalho com bases, scripts e sistemas personalizados para FiveM
-* 👕 Desenvolvo roupas, packs e modificações de texturas para FiveM
-* 🎨 Crio logos, banners, identidades visuais e artes profissionais
-* 🚀 Estou sempre buscando evoluir em tecnologia, design e desenvolvimento
+### Desenvolvedor de sistemas, ferramentas e soluções digitais
 
-📫 Entre em contato pelo e-mail: [brayandangui@gmail.com](mailto:brayandangui@gmail.com)
+Trabalho com desenvolvimento voltado para **FiveM**, **Discord**,  
+**otimização de sistemas**, **segurança** e projetos personalizados.
 
-<br>
+[![Discord](https://img.shields.io/badge/Discord-@bpi7-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com)
+[![Gmail](https://img.shields.io/badge/Contato-E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:brayandangui@gmail.com)
 
-### Tecnologias e ferramentas
-
-<div>
-  <img align="center" alt="JavaScript" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="HTML" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Node.js" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
-  <img align="center" alt="Python" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
 </div>
 
-<br>
+---
 
-### Contato
+## 👨‍💻 Sobre mim
 
-<div>
-  <a href="mailto:brayandangui@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
-  <a href="https://discord.gg/CapRhwSxGn">
-    <img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white">
-  </a>
+Sou desenvolvedor e designer, focado na criação de sistemas modernos,  
+funcionais e personalizados para projetos digitais e comunidades.
+
+Atualmente trabalho principalmente com:
+
+- 🎮 Bases, scripts e sistemas personalizados para FiveM
+- 🤖 Bots avançados para servidores do Discord
+- 🛡️ Desenvolvimento e estudo de sistemas anticheat
+- ⚡ Ferramentas de otimização e melhoria de desempenho
+- 🌐 Sites, painéis administrativos e sistemas web
+- 🎨 Interfaces, identidades visuais e experiências digitais
+- 🔐 Sistemas de segurança, proteção e gerenciamento
+
+Busco sempre aprimorar meus conhecimentos e desenvolver projetos  
+cada vez mais completos, seguros e profissionais.
+
+---
+
+## 🚀 Principais áreas
+
+### FiveM
+
+Desenvolvimento e personalização de bases, scripts, interfaces,  
+sistemas administrativos, campeonatos e integrações externas.
+
+### Discord
+
+Criação de bots para gerenciamento, tickets, segurança, lojas,  
+comunidades, campeonatos, logs e automações.
+
+### Otimização
+
+Desenvolvimento de ferramentas focadas em desempenho, organização,  
+limpeza de arquivos e otimização de configurações do sistema.
+
+### Segurança e anticheat
+
+Estudo e desenvolvimento de sistemas de proteção, análise de eventos,  
+detecção de comportamentos suspeitos e gerenciamento de punições.
+
+---
+
+## 🛠️ Tecnologias e linguagens
+
+<div align="center">
+
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Node.js](https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=node.js&logoColor=5FA04E)
+![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=3776AB)
+![HTML5](https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=1572B6)
+![C++](https://img.shields.io/badge/C++-Básico-111111?style=for-the-badge&logo=cplusplus&logoColor=00599C)
+
+</div>
+
+### Ferramentas
+
+<div align="center">
+
+![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white)
+![Visual Studio Code](https://img.shields.io/badge/VS_Code-111111?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-111111?style=for-the-badge&logo=visualstudio&logoColor=5C2D91)
+![Windows](https://img.shields.io/badge/Windows-111111?style=for-the-badge&logo=windows11&logoColor=0078D4)
+
+</div>
+
+---
+
+## 📊 Estatísticas
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Byndevelop&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Byndevelop&layout=compact&theme=github_dark&hide_border=true&locale=pt-br" />
+
+</div>
+
+---
+
+## 📌 Projetos e objetivos
+
+- Desenvolver ferramentas profissionais e bem estruturadas
+- Criar sistemas seguros e fáceis de configurar
+- Evoluir meus conhecimentos em desenvolvimento backend
+- Aprimorar meus conhecimentos em C++
+- Criar soluções personalizadas para diferentes comunidades
+- Melhorar constantemente a qualidade dos meus projetos
+
+---
+
+## 📫 Contato
+
+- **Discord:** `@bpi7`
+- **E-mail:** `brayandangui@gmail.com`
+- **GitHub:** `@Byndevelop`
+
+---
+
+<div align="center">
+
+### Transformando ideias em sistemas, ferramentas e experiências digitais.
+
+**Desenvolvido por Byn**
+
 </div>
