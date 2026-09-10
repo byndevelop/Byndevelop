@@ -44,16 +44,3 @@ Sou desenvolvedor e designer digital, voltado à criação de sistemas modernos,
 - Elevar continuamente a qualidade, a performance e a experiência de cada produto.
 
 ---
-
-## GitHub em números
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=byndevelop&show_icons=true&theme=github_dark&hide_border=true&title_color=58A6FF&icon_color=58A6FF" alt="Estatísticas de Byn no GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=byndevelop&layout=compact&theme=github_dark&hide_border=true&title_color=58A6FF" alt="Linguagens mais usadas por Byn" />
-</div>
-
----
-
-<div align="center">
-  <i>Transformando ideias em sistemas, ferramentas e experiências digitais.</i>
-</div>
